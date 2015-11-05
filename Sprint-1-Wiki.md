@@ -28,6 +28,8 @@ LocalDatabaseAccess pdf<br/>
     Hash: [c4fb9be9cec3f1beaafd4ba7739769d697aa54fa](https://github.com/tmb4qf/SWEngTeamY/commit/c4fb9be9cec3f1beaafd4ba7739769d697aa54fa)
 * Create seed data - Alexes<br/>
     Hash: [8fc7f181bf581b2142a9a04ed8fb1b3122d8ae82](https://github.com/tmb4qf/SWEngTeamY/commit/8fc7f181bf581b2142a9a04ed8fb1b3122d8ae82)
+* Load SQL into database<br/>
+No hash given for this - done on command line
 
 ### UI
 * Create skeleton - Christina (lead) and James<br/>
