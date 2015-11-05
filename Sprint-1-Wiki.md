@@ -27,9 +27,15 @@ LocalDatabaseAccess pdf<br/>
 * Create all DDL - Alexes<br/>
     Hash: [c4fb9be9cec3f1beaafd4ba7739769d697aa54fa](https://github.com/tmb4qf/SWEngTeamY/commit/c4fb9be9cec3f1beaafd4ba7739769d697aa54fa)
 * Create seed data - Alexes<br/>
-    Hash: [8fc7f181bf581b2142a9a04ed8fb1b3122d8ae82](https://github.com/tmb4qf/SWEngTeamY/commit/8fc7f181bf581b2142a9a04ed8fb1b3122d8ae82)
+    Hash: [8fc7f181bf581b2142a9a04ed8fb1b3122d8ae82]
+(https://github.com/tmb4qf/SWEngTeamY/commit/8fc7f181bf581b2142a9a04ed8fb1b3122d8ae82)
+    Hash: [c4fb9be9cec3f1beaafd4ba7739769d697aa54fa]
+    Hash: [5ee8a865b732ef107aafc7d9edd1e07eb7794171]
+    Hash: [12893aecc1686fc60d67cf312dffca2e951d4456]
+    Hash: [7e6c255fabeb5573eafbb456de397dc55821fd65]
+    Hash: [94df88a575b7177f567bb83428ab1ba7b895a5a6]
 * Load SQL into database<br/>
-No hash given for this - done on command line
+    No hash given for this - done on command line
 
 ### UI
 * Create skeleton - Christina (lead) and James<br/>
