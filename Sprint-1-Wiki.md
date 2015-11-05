@@ -1,17 +1,17 @@
 #Sprint 1 <br/>
 
-Date: 10/29/15<br/>
-Time: 2PM<br/>
-Location: Meeting room in Laffere<br/>
-Who attended: Alexes, James, AJ, Christina, Jack, and Tyler<br/>
+**Date**: 10/29/15<br/>
+**Time**: 2PM<br/>
+**Location**: Meeting room in Laffere<br/>
+**Who attended**: Alexes, James, AJ, Christina, Jack, and Tyler<br/>
 
-Prototype Location: http://testsprint1-jfpractice.rhcloud.com/index.php/LoginController <br/>
+**Prototype Location**: http://testsprint1-jfpractice.rhcloud.com/index.php/LoginController <br/>
 	* username: jack<br/>
 	* password: test<br/>
 
-Github Repository: https://github.com/tmb4qf/SWEngTeamY<br/>
+**Github Repository**: https://github.com/tmb4qf/SWEngTeamY<br/>
 
-Trello board documenting sprint can be found here: https://trello.com/b/jVvzJnkm/sweng<br/>
+**Trello board documenting sprint**: https://trello.com/b/jVvzJnkm/sweng<br/>
 
 WindowsGettingStarted pdf (or OSX)<br/>
 	* Due: Thursday Night<br/>
