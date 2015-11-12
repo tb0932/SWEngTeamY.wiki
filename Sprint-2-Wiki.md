@@ -5,13 +5,11 @@
 **Location**: Meeting room in Laffere<br/>
 **Who attended**: Alexes, James, AJ, Christina, Jack, and Tyler<br/>
 
-**Prototype Location**:  <br/>
+**Prototype Location**: http://testsprint1-jfpractice.rhcloud.com/index.php/LoginController <br/>
 
 **Github Repository**: https://github.com/tmb4qf/SWEngTeamY<br/>
 
 **Trello board documenting sprint**: https://trello.com/b/jVvzJnkm/sweng<br/>
-
-**Site Link**: http://testsprint1-jfpractice.rhcloud.com/index.php/LoginController</br>
 
 ## Sprint responsibilities
 
