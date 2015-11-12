@@ -28,8 +28,11 @@ Hash: [677854dfeac5c13159c2c655374f3b9dec1bd462](https://github.com/tmb4qf/SWEng
 
 ### Frontend
 * Complete form validation - James<br/>
+Hash:[e90d2acad00cf203a9e7f6fc62d104e4ffb0f9af]
+(https://github.com/tmb4qf/SWEngTeamY/commit/e90d2acad00cf203a9e7f6fc62d104e4ffb0f9af)
 * Get started on auto populate - Christina<br/>
-Hash: 09e0b53f0f229ef89eaf9895a030bd8f04f6410c
+Hash: [09e0b53f0f229ef89eaf9895a030bd8f04f6410c]
+(https://github.com/tmb4qf/SWEngTeamY/commit/09e0b53f0f229ef89eaf9895a030bd8f04f6410c)
 
 ###Backend
 * Write auto-populate functionality for the Controller-Tyler<br/>
