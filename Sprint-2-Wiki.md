@@ -29,7 +29,7 @@ Hash: [677854dfeac5c13159c2c655374f3b9dec1bd462](https://github.com/tmb4qf/SWEng
 ### Frontend
 * Complete form validation - James<br/>
 * Get started on auto populate - Christina<br/>
-* Using queries to input query data from form into database - Christina<br/>
+Hash: 09e0b53f0f229ef89eaf9895a030bd8f04f6410c
 
 ###Backend
 * Write auto-populate functionality for the Controller-Tyler<br/>
