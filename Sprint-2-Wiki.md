@@ -48,4 +48,4 @@ Hash: [09e0b53f0f229ef89eaf9895a030bd8f04f6410c]
 * Convert database queries to mySql from postgreSql, write the queries in proper codeigniter framework.<br/>
       Hash: [e86afd89faecf25da7344a7eed04da1624ac76d](https://github.com/tmb4qf/SWEngTeamY/commit/e86afd89faecf25da7344a7eed04da1624ac76d2)
 
-GitHub Wiki-Tyler
+* GitHub Wiki-Tyler
