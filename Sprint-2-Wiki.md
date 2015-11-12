@@ -6,6 +6,8 @@
 **Who attended**: Alexes, James, AJ, Christina, Jack, and Tyler<br/>
 
 **Prototype Location**: http://testsprint1-jfpractice.rhcloud.com/index.php/LoginController <br/>
+Username: Jack<br/>
+Password: Test<br/>
 
 **Github Repository**: https://github.com/tmb4qf/SWEngTeamY<br/>
 
@@ -46,3 +48,4 @@ Hash: [09e0b53f0f229ef89eaf9895a030bd8f04f6410c]
 * Convert database queries to mySql from postgreSql, write the queries in proper codeigniter framework.<br/>
       Hash: [e86afd89faecf25da7344a7eed04da1624ac76d](https://github.com/tmb4qf/SWEngTeamY/commit/e86afd89faecf25da7344a7eed04da1624ac76d2)
 
+GitHub Wiki-Tyler
