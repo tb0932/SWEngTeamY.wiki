@@ -11,6 +11,8 @@
 
 **Trello board documenting sprint**: https://trello.com/b/jVvzJnkm/sweng<br/>
 
+**Site Link**: http://testsprint1-jfpractice.rhcloud.com/index.php/LoginController</br>
+
 ## Sprint responsibilities
 
 ### Database
