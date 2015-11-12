@@ -45,7 +45,7 @@ Hash: [09e0b53f0f229ef89eaf9895a030bd8f04f6410c]
       Hash: [0e30796f7e73c5b74e206baeea5ad332480711fd](https://github.com/tmb4qf/SWEngTeamY/commit/0e30796f7e73c5b74e206baeea5ad332480711fd)
 * Write queries to aid in dynamically loading the seed data as options for the user - Alexes<br/>
       Hash: [9bef629d79011310abf23e05256ccf56481cd9c2](https://github.com/tmb4qf/SWEngTeamY/commit/9bef629d79011310abf23e05256ccf56481cd9c2)
-* Convert database queries to mySql from postgreSql, write the queries in proper codeigniter framework.<br/>
+* Convert database queries to mySql from postgreSql, write the queries in proper codeigniter framework.-AJ<br/>
       Hash: [e86afd89faecf25da7344a7eed04da1624ac76d](https://github.com/tmb4qf/SWEngTeamY/commit/e86afd89faecf25da7344a7eed04da1624ac76d2)
 
 * GitHub Wiki-Tyler
