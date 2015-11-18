@@ -7,7 +7,7 @@
 
 **Prototype Location**: http://testsprint1-jfpractice.rhcloud.com/index.php/LoginController <br/>
 Username: jrf5x8<br/>
-Password: Test<br/>
+Password: test<br/>
 
 **Github Repository**: https://github.com/tmb4qf/SWEngTeamY<br/>
 
