@@ -6,8 +6,8 @@
 **Who attended**: Alexes, James, AJ, Christina, Jack, and Tyler<br/>
 
 **Prototype Location**: http://testsprint1-jfpractice.rhcloud.com/index.php/LoginController <br/>
-Username: <br/>
-Password: <br/>
+Username: jrf5x8<br/>
+Password: test<br/>
 
 **Github Repository**: https://github.com/tmb4qf/SWEngTeamY<br/>
 
