@@ -28,8 +28,8 @@ Password: <br/>
 Hash:[10d9535bdb0cfa1998541a3547f0fc8e58f2dad4]
 (https://github.com/tmb4qf/SWEngTeamY/commit/10d9535bdb0cfa1998541a3547f0fc8e58f2dad4)
 * Added extra form validation (increased maintainability in code), and cleaned up various php and formatting errors throughout the form.  Integrated form validation and styling into production form. Previously were only in dummy form. Started to work on form submission to the database- Christina<br/>
-Hash:[76d3b3c044d532e99874e0525276b0f91fd233d3]
-(https://github.com/tmb4qf/SWEngTeamY/commit/76d3b3c044d532e99874e0525276b0f91fd233d3)
+Hash:[f4fb6d77ca92b0251063a7c9928bdcf4e450f238]
+(https://github.com/tmb4qf/SWEngTeamY/commit/f4fb6d77ca92b0251063a7c9928bdcf4e450f238)
 
 ###Backend
 * Create Model to copy the security from another employee - Alexes<br/>
